@@ -15,6 +15,7 @@ def listar_operacoes():
     return df
 
 def inserir_operacao(produto, estacao, operacao, tempo, precedente):
+    # insere nova operação no db
     conn = conectar()
     cur = conn.cursor()
     cur.execute("""
